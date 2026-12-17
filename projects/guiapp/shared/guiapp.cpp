@@ -7,7 +7,7 @@ namespace
 lv_obj_t *s_pStatusLabel = 0;
 }
 
-void GuiAppCreate (const char *pStatus)
+void cd (const char *pStatus)
 {
     lv_obj_t *pScreen = lv_screen_active ();
     if (pScreen == 0)
